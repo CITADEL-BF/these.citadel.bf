@@ -1,45 +1,57 @@
 [
   {
+    "id": "citadel-2022-fake-news-detection",
+    "title": "Création d'une Base de données de Fake News et Création d'un Modèle de Détection de Fake News à partir de l'Intelligence Artificielle",
+    "authors": [
+      { "name": "Sidbewendin Angelique Yameogo", "affiliation": "Université Joseph Ki-Zerbo", "fellow_code": "F008" }
+    ],
+    "type": "Mémoire",
+    "venue": "Université Joseph Ki-Zerbo, Ouagadougou, 2022",
+    "year": 2022,
+    "date": "2022-10-27",
+    "abstract": "Les fake news, ou fausses nouvelles, ont pris une ampleur considérable avec la généralisation des réseaux sociaux, où l'information circule sans obligation de vérification préalable. Ce mémoire porte sur la mise en place d'un référentiel de fausses nouvelles ainsi que d'un système de détection automatique s'appuyant sur l'intelligence artificielle, le traitement du langage naturel et l'apprentissage automatique. L'approche repose sur le modèle de langage CamemBERT, un modèle pré-entraîné sur le corpus français OSCAR utilisant l'architecture BERT. Les résultats obtenus, avec un score F1 de 99,34%, montrent que la méthode proposée facilite efficacement l'identification des fausses nouvelles en langue française.",
+    "keywords": ["Fausses nouvelles", "Fakipedia", "Apprentissage automatique", "Traitement du langage naturel"],
+    "pdf_url": "papers/Rapport_Angelique.pdf",
+    "doi": "",
+    "status": "Publié",
+    "theme": "LANGUE & PATRIMOINE",
+    "featured": false
+  },
+  {
+    "id": "citadel-2023-eaux-souterraines-ia",
+    "title": "Prédiction du Niveau des Eaux Souterraines en utilisant des techniques d'Intelligence Artificielle",
+    "authors": [
+      { "name": "Abdoul Aziz Bonkoungou", "affiliation": "Ecole Polytechnique de Ouagadougou / CITADEL", "fellow_code": "F007" }
+    ],
+    "type": "Mémoire",
+    "venue": "Ecole Polytechnique de Ouagadougou, Ouagadougou, 2023",
+    "year": 2023,
+    "date": "2023-12-07",
+    "abstract": "Les eaux souterraines constituent une ressource précieuse pour compléter les eaux de surface au Burkina Faso. Cette étude introduit un cadre robuste utilisant des méthodologies d'intelligence artificielle pour prédire les niveaux des eaux souterraines dans six piézomètres du plateau central du Burkina Faso, à partir de mesures piézométriques, de précipitations et d'indices de végétation. Trois modèles (NeuralProphet, XGBoost et LSTM) sont comparés, XGBoost surpassant les autres en précision prédictive. Une application web a été mise en place pour analyser et prévoir les niveaux des eaux souterraines, facilitant la prise de décision pour la gestion durable des ressources en eau.",
+    "keywords": ["XGBoost", "NeuralProphet"],
+    "pdf_url": "papers/Rapport_PFE_Final_BONKOUNGOU_Aziz.pdf",
+    "doi": "",
+    "status": "Publié",
+    "theme": "ÉNERGIE ET CHANGEMENT CLIMATIQUE",
+    "featured": false
+  },
+  {
     "id": "citadel-2024-french-to-moore",
     "title": "A Low-Resource Language Translation: French To Mooré",
     "authors": [
-      {
-        "name": "Hamed Joseph Ouily",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Aminata Sabane",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Delwende Eliane Birba",
-        "affiliation": "AI-KING GROUP"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Abdoul-Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr Bissyande",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      }
+      { "name": "Hamed Joseph Ouily", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F016" },
+      { "name": "Aminata Sabane", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Delwende Eliane Birba", "affiliation": "AI-KING GROUP" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Abdoul-Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Dr Bissyande", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "HAL Open Science (Preprint)",
     "year": 2024,
     "date": "30 Jan 2024",
     "abstract": "Natural Language Processing (NLP) is an exciting field of artificial intelligence with the goal of enabling machines to understand human language. Neural Machine Translation (NMT) offers the ability to effectively translate text from a source language to a target language. However, most African languages, especially those in Burkina Faso, have received very little research attention. In this article, we propose automated translation models French to Moore based on Transformers. We achieved a BLEU score of 71.18 for the French to Moore translation. A web application was also developed to make the translation accessible to the public.",
-    "keywords": [
-      "Natural Language Processing",
-      "Neural Machine Translation",
-      "Low-Resource Language",
-      "Moore Language",
-      "Transformers"
-    ],
+    "keywords": ["Natural Language Processing", "Neural Machine Translation", "Low-Resource Language", "Moore Language", "Transformers"],
     "pdf_url": "papers/2024-french-to-moore.pdf",
     "doi": "https://doi.org/10.1007/978-3-031-88226-5_30",
     "status": "Preprint",
@@ -50,43 +62,19 @@
     "id": "citadel-2024-hemorrhagic-stroke",
     "title": "AI-Based Approach for Early Diagnosis Support in Hemorrhagic Stroke",
     "authors": [
-      {
-        "name": "Athanase Sawadogo",
-        "affiliation": "Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Lydie Simone Tapsoba",
-        "affiliation": "LAMI, Ouagadougou"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr sabane",
-        "affiliation": "Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Dr Bissyande",
-        "affiliation": "Université Joseph KI-ZERBO / CITADEL"
-      }
+      { "name": "Athanase Sawadogo", "affiliation": "Université Joseph KI-ZERBO", "fellow_code": "F019" },
+      { "name": "Lydie Simone Tapsoba", "affiliation": "LAMI, Ouagadougou" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Dr sabane", "affiliation": "Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Dr Bissyande", "affiliation": "Université Joseph KI-ZERBO / CITADEL", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "CITADEL Research Paper",
     "year": 2024,
     "date": "2024",
     "abstract": "A hemorrhagic stroke is a life-threatening medical condition that happens when a blood vessel in your brain ruptures and bleeds. The current definitive diagnosis is based on brain scanning, but clinical diagnosis is complex and depends on the skills of the practitioner. This study proposes an artificial intelligence approach for medical assistance in the early clinical diagnosis of hemorrhagic strokes. Three machine learning models were compared: logistic regression, Random Forest and artificial neural networks. The Random Forest model achieved 99.33% accuracy on simulation data and 99.05% on validation data, demonstrating satisfactory results to help health workers make rapid diagnosis.",
-    "keywords": [
-      "Hemorrhagic Stroke",
-      "Machine Learning",
-      "Random Forest",
-      "Clinical Diagnosis",
-      "Healthcare AI"
-    ],
+    "keywords": ["Hemorrhagic Stroke", "Machine Learning", "Random Forest", "Clinical Diagnosis", "Healthcare AI"],
     "pdf_url": "papers/2024-hemorrhagic-stroke.pdf",
     "doi": "",
     "status": "Publié",
@@ -97,39 +85,18 @@
     "id": "citadel-2024-news-summaries-gpt",
     "title": "AI-driven Generation of News Summaries: Leveraging GPT and Pegasus Summarizer for Efficient Information Extraction",
     "authors": [
-      {
-        "name": "Issiaka Faissal Compaore",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr sabane",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr Bissyande",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      }
+      { "name": "Issiaka Faissal Compaore", "affiliation": "CITADEL / Université Joseph KI-ZERBO" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Dr sabane", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Dr Bissyande", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "HAL Open Science (Preprint)",
     "year": 2024,
     "date": "5 Feb 2024",
     "abstract": "The escalating volume of online information presents a formidable challenge in swiftly accessing pertinent news. This research explores the design and implementation of an online press synthesis tool using advanced AI models. Two pre-trained models, GPT-3.5 Turbo 16k and Pegasus Summarizer, were used to generate high-quality automatic summaries from scraped articles. The methodology encompasses web scraping with Beautiful Soup, model integration, similarity calculation for duplicate detection, and audio matching. GPT-3.5 Turbo 16k achieved the best performance with a BLEU score of 16.39% and a ROUGE score of 0.66% on reference summaries.",
-    "keywords": [
-      "Online Press",
-      "Artificial Intelligence",
-      "Web Scraping",
-      "Transformers",
-      "Abstractive Summarization"
-    ],
+    "keywords": ["Online Press", "Artificial Intelligence", "Web Scraping", "Transformers", "Abstractive Summarization"],
     "pdf_url": "papers/2024-news-summaries-gpt.pdf",
     "doi": "",
     "status": "Preprint",
@@ -140,39 +107,18 @@
     "id": "citadel-2024-security-situation-bf",
     "title": "Artificial Intelligence for the Analysis of the Security Situation in Burkina Faso",
     "authors": [
-      {
-        "name": "Abdoul Fataoh Kaboré",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Maimouna Ouattara",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL"
-      }
+      { "name": "Abdoul Fataoh Kaboré", "affiliation": "CITADEL", "fellow_code": "F020" },
+      { "name": "Maimouna Ouattara", "affiliation": "CITADEL", "fellow_code": "F013" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "HAL Open Science (Preprint) / AFRICOMM",
     "year": 2024,
     "date": "30 Jan 2024",
     "abstract": "In the face of insecurity caused by terrorism in Burkina Faso since 2015, the population expresses their feelings through comments on social platforms, creating significant amounts of data. This study introduces a web scraping tool to gather data, then employs sentiment analysis and hate speech detection models based on transformers. The contributions include establishing a textual corpus related to the security situation, proposing an AI-based methodological approach for data analysis, and suggesting a dashboard for visualizing results. Results reveal increased negative sentiments and hate speech during periods marked by terrorist attacks.",
-    "keywords": [
-      "Security Situation",
-      "Web Scraping",
-      "Sentiment Analysis",
-      "Hate Speech Detection",
-      "Transformers"
-    ],
+    "keywords": ["Security Situation", "Web Scraping", "Sentiment Analysis", "Hate Speech Detection", "Transformers"],
     "pdf_url": "papers/2024-security-situation-bf.pdf",
     "doi": "https://doi.org/10.1007/978-3-031-81573-7_14",
     "status": "Preprint",
@@ -183,39 +129,18 @@
     "id": "citadel-2024-fakipedia",
     "title": "Fakipedia: Building and exploiting an AI model for detecting online fake news in Burkina Faso",
     "authors": [
-      {
-        "name": "Angelique S. Yameogo",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Abdoul-Kader Kabore",
-        "affiliation": "CITADEL"
-      }
+      { "name": "Angelique S. Yameogo", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F008" },
+      { "name": "Dr SABANE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F001" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Abdoul-Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" }
     ],
     "type": "Article",
     "venue": "HAL Open Science (Preprint)",
     "year": 2024,
     "date": "30 Jan 2024",
     "abstract": "Misinformation poses a significant challenge, especially in developing countries with low literacy rates. The rapid spread on social media, coupled with the lack of robust verification mechanisms, makes distinguishing between credible and false information increasingly difficult. This document outlines efforts to address this challenge in Burkina Faso using the pre-trained linguistic model CAMEMBERT. Preliminary results show high performance with up to a 99.34% F1 score on Fakipedia, suggesting that certain blatant instances of false information can be effectively identified and stopped by automated tools.",
-    "keywords": [
-      "Fake News",
-      "Machine Learning",
-      "Text Classification",
-      "camemBERT",
-      "Artificial Intelligence"
-    ],
+    "keywords": ["Fake News", "Machine Learning", "Text Classification", "camemBERT", "Artificial Intelligence"],
     "pdf_url": "papers/2024-fakipedia.pdf",
     "doi": "https://hal.science/hal-04425410v1",
     "status": "Preprint",
@@ -226,31 +151,16 @@
     "id": "citadel-2024-video-analytics",
     "title": "Optimizing Real-time Video Analytics for Resource-Constrained Environments",
     "authors": [
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      }
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Dr SABANE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F001" }
     ],
     "type": "Conférence",
     "venue": "EAI AFRICOMM 2024 - 16th EAI International Conference on e-Infrastructure and e-Services for Developing Countries, Abidjan",
     "year": 2024,
     "date": "Nov 2024",
     "abstract": "Developing countries face a growing demand for video analytics, yet often lack sufficient computational resources. This paper addresses the challenge of deploying real-time video analytics systems on resource-constrained devices, including edge systems. Several techniques are introduced and evaluated, including image resizing, frame skipping, parallel processing, forwarding, queue management, memory optimization, and buffering. Experiments using YOLOv8 for object detection on both CPU and GPU demonstrate effective balancing of performance and resource consumption, enabling real-time video analytics without compromising accuracy and paving the way for practical monitoring and alert systems.",
-    "keywords": [
-      "RTSP Stream",
-      "Real-time Video Analytics",
-      "Computational Optimization",
-      "Post-Training Optimization",
-      "YOLOv8"
-    ],
+    "keywords": ["RTSP Stream", "Real-time Video Analytics", "Computational Optimization", "Post-Training Optimization", "YOLOv8"],
     "pdf_url": "papers/2024-video-analytics.pdf",
     "doi": "https://doi.org/10.1007/978-3-032-01910-3_16",
     "status": "Publié",
@@ -261,39 +171,18 @@
     "id": "citadel-2024-deepfake-audio",
     "title": "Evaluating Acoustic Parameters for DeepFake Audio Identification",
     "authors": [
-      {
-        "name": "Albérick Euraste Djiré",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      },
-      {
-        "name": "Abdoul-Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université Joseph KI-ZERBO"
-      }
+      { "name": "Albérick Euraste Djiré", "affiliation": "CITADEL", "fellow_code": "F021" },
+      { "name": "Dr SABANE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F002" },
+      { "name": "Abdoul-Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL", "fellow_code": "F004" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université Joseph KI-ZERBO", "fellow_code": "F001" }
     ],
     "type": "Conférence",
     "venue": "HAL Open Science (Preprint)",
     "year": 2024,
     "date": "19 Fev 2024",
     "abstract": "This paper explores the field of machine learning applied to signal processing, focusing on the identification of deepfake audio. With the emergence of audio deepfakes used to orchestrate scams, spread misinformation and manipulate public opinion, the need for robust detection methods is critical. The study presents a comparative review of acoustic parameters used in deepfake audio detection, including pitch, energy, spectral features, MFCCs and mel-spectrograms, evaluating their effectiveness in distinguishing authentic from synthetic speech.",
-    "keywords": [
-      "DeepFake",
-      "Audio Detection",
-      "MFCC",
-      "Mel-Spectrogram",
-      "Signal Processing"
-    ],
+    "keywords": ["DeepFake", "Audio Detection", "MFCC", "Mel-Spectrogram", "Signal Processing"],
     "pdf_url": "papers/2024-deepfake-audio.pdf",
     "doi": "https://doi.org/10.1109/AMCAI59331.2023.10431521",
     "status": "Preprint",
@@ -304,39 +193,18 @@
     "id": "citadel-2024-android-leaks",
     "title": "Detecting Illicit Data Leaks on Android Smartphones Using an Artificial Intelligence Models",
     "authors": [
-      {
-        "name": "Serge Lionel Nikiema",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Abdoul-Kader Kabore",
-        "affiliation": "CITADEL"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      }
+      { "name": "Serge Lionel Nikiema", "affiliation": "CITADEL", "fellow_code": "F018" },
+      { "name": "Dr SABANE", "affiliation": "Université Joseph Ki-Zerbo", "fellow_code": "F002" },
+      { "name": "Abdoul-Kader Kabore", "affiliation": "CITADEL", "fellow_code": "F017" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F004" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "AIAI 2024, IFIP AICT 712, Springer Nature Switzerland",
     "year": 2024,
     "date": "19 June 2024",
     "abstract": "In today's digital landscape, hackers and espionage agents are increasingly targeting Android. This study introduces DeepDetector, a system based on artificial intelligence to recognize data thefts in Android. The model is based upon a large dataset of clean and tainted network traffic trained using a Random Forest Classifier. DeepDetector achieves 82.9% accuracy for connection anomaly detection and 89.9% recall, while getting 78.9% accuracy and 81.6 recall for detection under a system mounted with Raspberry Pi. Automatic data collection, dataset preparation, training and testing of the model, as well as leak detection are ensured.",
-    "keywords": [
-      "Android",
-      "Mobile Security",
-      "Data Leak",
-      "Machine Learning",
-      "Anomaly Detection"
-    ],
+    "keywords": ["Android", "Mobile Security", "Data Leak", "Machine Learning", "Anomaly Detection"],
     "pdf_url": "papers/2024-android-leaks.pdf",
     "doi": "10.1007/978-3-031-63215-0_14",
     "status": "Publié",
@@ -347,41 +215,18 @@
     "id": "citadel-2024-ia-securite-burkina",
     "title": "L'intelligence artificielle pour l'analyse de la situation sécuritaire du Burkina Faso",
     "authors": [
-      {
-        "name": "Abdoul Fataoh Kabore",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Maimouna Ouattara",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Adama Soro",
-        "affiliation": "Université Norbert Zongo"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "CITADEL / Université du Luxembourg"
-      }
+      { "name": "Abdoul Fataoh Kabore", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F020" },
+      { "name": "Maimouna Ouattara", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F013" },
+      { "name": "Adama Soro", "affiliation": "Université Norbert Zongo" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F004" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "CITADEL / Université du Luxembourg", "fellow_code": "F017" }
     ],
     "type": "Article",
     "venue": "À VÉRIFIER (non visible sur la première page)",
     "year": 2024,
     "date": "2024",
     "abstract": "Depuis août 2015, le Burkina Faso fait l'objet d'attaques terroristes visant aussi bien les forces de Défense et de Sécurité (FDS) que les populations civiles. Cette situation d'insécurité impacte le pays dans tous les domaines et se manifeste par des débats nourris au sein de l'opinion publique, notamment sur les réseaux sociaux et dans les commentaires d'articles en ligne. Cet article propose une analyse de la situation sécuritaire à partir d'un corpus de 1080 articles et 13975 commentaires d'internautes, collectés par web scraping. Des techniques d'intelligence artificielle, notamment basées sur les modèles Transformers, sont appliquées pour effectuer une analyse de sentiments (positif, négatif, mixte) et identifier les principales thématiques et tendances qui se dégagent des perceptions des populations sur la situation sécuritaire du pays.",
-    "keywords": [
-      "Sécurité",
-      "Intelligence Artificielle",
-      "Transformers",
-      "Analyse de sentiments",
-      "Web scraping",
-      "Burkina Faso",
-      "Terrorisme"
-    ],
+    "keywords": ["Sécurité", "Intelligence Artificielle", "Transformers", "Analyse de sentiments", "Web scraping", "Burkina Faso", "Terrorisme"],
     "pdf_url": "papers/2024-ia-securite-burkina.pdf",
     "doi": "",
     "status": "Publié",
@@ -392,53 +237,21 @@
     "id": "citadel-2023-metatptrans",
     "title": "MetaTPTrans: A Meta Learning Approach for Multilingual Code Representation Learning",
     "authors": [
-      {
-        "name": "Weiguo Pian",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Hanyu Peng",
-        "affiliation": "Baidu Inc., Beijing"
-      },
-      {
-        "name": "Xunzhu Tang",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Tiezhu Sun",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Haoye Tian",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Andrew Habib",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Jacques Klein",
-        "affiliation": "SnT, University of Luxembourg"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL/ Université Virtuelle du Burkina Faso"
-      }
+      { "name": "Weiguo Pian", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Hanyu Peng", "affiliation": "Baidu Inc., Beijing" },
+      { "name": "Xunzhu Tang", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Tiezhu Sun", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Haoye Tian", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Andrew Habib", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Jacques Klein", "affiliation": "SnT, University of Luxembourg" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL/ Université Virtuelle du Burkina Faso", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "AAAI-23, The Thirty-Seventh AAAI Article on Artificial Intelligence",
     "year": 2023,
     "date": "2023",
     "abstract": "Representation learning of source code is essential for applying machine learning to software engineering tasks. Learning code representation from a multilingual source code dataset has been shown to be more effective than learning from single-language datasets separately, since more training data from multilingual dataset improves the model's ability to extract language-agnostic information from source code. However, existing multilingual training overlooks the language-specific information which is crucial for modeling source code across different programming languages, while only focusing on learning a unified model with shared parameters among different languages for language-agnostic information modeling. To address this problem, we propose MetaTPTrans, a meta learning approach for multilingual code representation learning. MetaTPTrans generates different parameters for the feature extractor according to the specific programming language type of the input code snippet, enabling the model to learn both language-agnostic and language-specific information with dynamic parameters in the feature extractor. We conduct experiments on the code summarization and code completion tasks to verify the effectiveness of our approach. The results demonstrate the superiority of our approach with significant improvements on state-of-the-art baselines.",
-    "keywords": [
-      "Meta Learning",
-      "Code Representation",
-      "Multilingual",
-      "Transformers",
-      "Code Summarization",
-      "Code Completion",
-      "AST"
-    ],
+    "keywords": ["Meta Learning", "Code Representation", "Multilingual", "Transformers", "Code Summarization", "Code Completion", "AST"],
     "pdf_url": "papers/2023-metatptrans.pdf",
     "doi": "https://doi.org/10.1609/aaai.v37i4.25654",
     "status": "Publié",
@@ -449,37 +262,17 @@
     "id": "citadel-2023-snetoolkit",
     "title": "SNEToolkit: Spatial named entities disambiguation toolkit",
     "authors": [
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Rémy Decoupes",
-        "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE"
-      },
-      {
-        "name": "Mathieu Roche",
-        "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE / CIRAD, Montpellier"
-      },
-      {
-        "name": "Maguelonne Teisseire",
-        "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE"
-      }
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F004" },
+      { "name": "Rémy Decoupes", "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE" },
+      { "name": "Mathieu Roche", "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE / CIRAD, Montpellier" },
+      { "name": "Maguelonne Teisseire", "affiliation": "TETIS, Univ Montpellier, AgroParisTech, CIRAD, CNRS, INRAE" }
     ],
     "type": "Article",
     "venue": "SoftwareX, Volume 23, Article 101480, Elsevier",
     "year": 2023,
     "date": "23, July 2023",
     "abstract": "\"Can you tell me where San Jose is located?\" \"Uh! Do you know that there are more than 1700 locations named San Jose in the world?\" The official name of a location is often not the name with which we are familiar. Spatial named entity (SNE) disambiguation is the process of identifying and assigning precise coordinates to a place name that can be identified in a text. This task is not always straightforward, especially when the place name in question is ambiguous for various reasons. In this context, we are interested in the disambiguation of spatial named entities that can be identified in a textual document on a country level. The solution that we propose is based on a set of techniques that allow us to disambiguate the spatial entity considering the context in which it is mentioned from a certain number of characteristics that are specific to it. The solution uses as input a textual document and extricates the named entities identified therein while associating them with the correct coordinates. SNE disambiguation is designed to support the process of fast exploration of spatiotemporal data analysis, most often for event tracking. The proposed approach was tested on 1360 SNEs extracted from the GeoVirus dataset. The results show that SNEToolkit outperformed the baseline, the standard Geonames geocoder, with a recall value of 0.911 against a recall value of 0.871 for the baseline. A flexible Python package is provided for end users.",
-    "keywords": [
-      "Spatial named entity",
-      "Disambiguation",
-      "Geocoding",
-      "Software",
-      "NLP",
-      "Geonames",
-      "spaCy"
-    ],
+    "keywords": ["Spatial named entity", "Disambiguation", "Geocoding", "Software", "NLP", "Geonames", "spaCy"],
     "pdf_url": "papers/2023-snetoolkit.pdf",
     "doi": "10.1016/j.softx.2023.101480",
     "status": "Publié",
@@ -490,46 +283,19 @@
     "id": "citadel-2025-text-to-owl-tuberculose",
     "title": "Text-to-OWL: Automated Ontology Construction for Tuberculosis Treatment Recommendation Using Generative AI",
     "authors": [
-      {
-        "name": "Zonabo Ouédraogo",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Lydie Simone Tapsoba",
-        "affiliation": "Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "Université du Luxembourg"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université du Luxembourg"
-      }
+      { "name": "Zonabo Ouédraogo", "affiliation": "CITADEL / Université Joseph Ki-Zerbo" },
+      { "name": "Lydie Simone Tapsoba", "affiliation": "Université Joseph Ki-Zerbo" },
+      { "name": "Dr SABANE", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F002" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F004" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "Université du Luxembourg", "fellow_code": "F017" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université du Luxembourg", "fellow_code": "F001" }
     ],
     "type": "Conférence",
     "venue": "AFRICOMM 2024 — International Conference on e-Infrastructure and e-Services for Developing Countries. In: Towards New e-Infrastructure and e-Services for Developing Countries, LNICST vol. 653, Springer, Cham, pp. 281-294",
     "year": 2025,
     "date": "2025-10-23",
     "abstract": "This paper presents an automated approach for building ontologies to improve treatment recommendations for tuberculosis (TB), in particular multidrug-resistant tuberculosis (MDR-TB) cases in Burkina Faso, using generative language models such as GPT-3. The aim is to facilitate the personalization of treatments according to the patient profile and drug resistance. Two approaches were explored: an automated approach based on the DaVinci GPT-3 model to generate OWL axioms from natural language sentences and a semi-automated approach using text extraction and natural language processing (NLP) techniques. The automated approach was fine-tuned with a dataset consisting of technical guidelines on TB management. The automated approach created an ontology composed of 158 classes, 55 object properties and 57 data properties, outperforming the semi-automated approach in terms of efficiency and accuracy. The axioms generated were validated using Protégé and integrated into a formal knowledge base. The study demonstrates that the use of language models such as GPT-3 can efficiently automate ontology generation, reducing human intervention. This approach is particularly well-suited to the management of complex MDR-TB cases and paves the way for standardization of treatment recommendations, while remaining adaptable to local specificities.",
-    "keywords": [
-      "Tuberculosis",
-      "Generative AI",
-      "Ontologies",
-      "Medical Decision Support Systems",
-      "Text-to-Ontology",
-      "GPT-3",
-      "OWL",
-      "MDR-TB"
-    ],
+    "keywords": ["Tuberculosis", "Generative AI", "Ontologies", "Medical Decision Support Systems", "Text-to-Ontology", "GPT-3", "OWL", "MDR-TB"],
     "pdf_url": "papers/2025-text-to-owl-tuberculose.pdf",
     "doi": "10.1007/978-3-032-01910-3_18",
     "status": "Publié",
@@ -540,47 +306,293 @@
     "id": "citadel-2023-voice-moore",
     "title": "Voice Interaction in Moore Language: Study on Isolated Word Recognition in Audio Samples",
     "authors": [
-      {
-        "name": "Moumini Kaboré",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Rodrique Kafando",
-        "affiliation": "CITADEL / Université Virtuelle du Burkina Faso"
-      },
-      {
-        "name": "Dr SABANE",
-        "affiliation": "Département d'Informatique, UFR/SEA - Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Abdoul Kader Kabore",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      },
-      {
-        "name": "Dr BISSYANDE",
-        "affiliation": "CITADEL / Université Joseph Ki-Zerbo"
-      }
+      { "name": "Moumini Kaboré", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F022" },
+      { "name": "Rodrique Kafando", "affiliation": "CITADEL / Université Virtuelle du Burkina Faso", "fellow_code": "F004" },
+      { "name": "Dr SABANE", "affiliation": "Département d'Informatique, UFR/SEA - Université Joseph Ki-Zerbo", "fellow_code": "F002" },
+      { "name": "Abdoul Kader Kabore", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F017" },
+      { "name": "Dr BISSYANDE", "affiliation": "CITADEL / Université Joseph Ki-Zerbo", "fellow_code": "F001" }
     ],
     "type": "Article",
     "venue": "JRI 2023 — Journées de Recherche en Informatique, Ouagadougou, Burkina Faso (December 18-20, 2023), EAI",
     "year": 2023,
     "date": "2023-12-18",
     "abstract": "This paper explores the optimization of telephone functionalities through voice interaction in the Moore language, prevalent in Burkina Faso. Data gathered from 492 individuals in Ouagadougou, representing diverse dialects and vocal intensities across age groups, informs the study. Employing K-Nearest Neighbor (KNN), Random Forest (RF), and Recurrent Neural Networks (RNNs), the analysis focuses on 29 Moore language commands, prioritizing practicality and user interaction. The findings suggest promising prospects for RNNs, achieving a 63% accuracy in recognizing isolated words. This success hints at potential advancements in RNNs, incorporating attention mechanisms and end-to-end technology, catering to the voice-controlled mobile device needs of Moore speakers.",
-    "keywords": [
-      "Isolated Word Recognition",
-      "RNN",
-      "Mel-Frequency Cepstral Coefficient",
-      "MFCC",
-      "KNN",
-      "Random Forest",
-      "Moore",
-      "Speech Recognition",
-      "Burkina Faso"
-    ],
+    "keywords": ["Isolated Word Recognition", "RNN", "Mel-Frequency Cepstral Coefficient", "MFCC", "KNN", "Random Forest", "Moore", "Speech Recognition", "Burkina Faso"],
     "pdf_url": "papers/2023-voice-moore.pdf",
     "doi": "10.4108/eai.18-12-2023.2348169",
     "status": "Publié",
     "theme": "LANGUE & PATRIMOINE",
     "featured": false
-  }
+  },
+  {
+    "id": "citadel-2024-mppt-ia-photovoltaique",
+    "title": "Amélioration des performances d'un système solaire photovoltaïque à partir d'un algorithme MPPT basé sur l'intelligence artificielle",
+    "authors": [
+      { "name": "Sidnoma Lorenza Marie-Lise Nakoulma", "affiliation": "Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF) / CITADEL", "fellow_code": "F023" }
+    ],
+    "type": "Rapport",
+    "venue": "ISGE-BF, Ouagadougou, 2024",
+    "year": 2024,
+    "date": "2024-12-02",
+    "abstract": "L'optimisation du rendement des systèmes photovoltaïques reste complexe en raison des fluctuations d'ensoleillement et de température, ainsi que de leur nature non linéaire. Ce travail propose une amélioration des performances d'un système solaire photovoltaïque grâce à un algorithme MPPT (Maximum Power Point Tracking) basé sur les réseaux de neurones artificiels, en alternative aux méthodes conventionnelles telles que P&O et INC qui montrent leurs limites dans des conditions environnementales dynamiques. Contrairement aux méthodes classiques, l'approche basée sur l'IA s'ajuste en temps réel aux variations environnementales, offrant une solution plus réactive et efficace pour maximiser la conversion de l'énergie solaire en électricité.",
+    "keywords": ["MPPT", "Photovoltaïque", "Réseaux de neurones artificiels", "Intelligence artificielle", "Énergie solaire"],
+    "pdf_url": "papers/Rapport_Lorenza- VFinale.pdf",
+    "doi": "",
+    "status": "Publié",
+    "theme": "ÉNERGIE ET CHANGEMENT CLIMATIQUE",
+    "featured": false
+  },
+  {
+  "id": "citadel-2024-non-determinisme-llm-generation-code",
+  "title": "Non-Déterminisme des Grands Modèles de Langages (LLM) dans la Génération de Code – Cas de l'Invite basée sur l'Arbre des Pensées",
+  "authors": [
+    { "name": "Salimata Sawadogo", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F024" }
+  ],
+  "type": "Mémoire",
+  "venue": "Université Joseph Ki-Zerbo, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-07-25",
+  "abstract": "Les grands modèles de langage (LLM) excellent dans la génération de code, mais produisent des résultats incohérents qui menacent la fiabilité du code généré. Ce mémoire étudie l'Arbre des Pensées (Tree of Thoughts, ToT), une méthode visant à réduire ce non-déterminisme tout en améliorant la qualité des résultats. L'efficacité de l'approche ToT a été évaluée sur le modèle GPT-3.5 Turbo à travers une analyse de 829 problèmes de génération de code sur plusieurs benchmarks (CodeContests, APPS, HumanEval). Les résultats montrent une réduction significative du non-déterminisme et une forte similitude entre les codes générés, bien que cette amélioration varie selon les caractéristiques des tâches de codage, avec des résultats moins marqués sur HumanEval.",
+  "keywords": ["Génération de code", "Arbre des pensées", "Grands modèles de langage", "Non-déterminisme", "GPT-3.5 Turbo"],
+  "pdf_url": "papers/Mémoire_Master_F.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "CONFIDENTIALITÉ ET EXPLICABILITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2025-nondeterminism-gpt35-saner",
+  "title": "Revisiting the Non-Determinism of Code Generation by the GPT-3.5 Large Language Model",
+  "authors": [
+    { "name": "Salimata Sawadogo", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F024" },
+    { "name": "Aminata Sabane", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F002" },
+    { "name": "Rodrique Kafando", "affiliation": "Université Virtuelle du Burkina Faso / CITADEL", "fellow_code": "F004" },
+    { "name": "Abdoul Kader Kabore", "affiliation": "Université du Luxembourg / CITADEL", "fellow_code": "F017" },
+    { "name": "Tegawende F. Bissyande", "affiliation": "Université du Luxembourg / Université Joseph Ki-Zerbo", "fellow_code": "F001" }
+  ],
+  "type": "Conférence",
+  "venue": "2025 IEEE International Conference on Software Analysis, Evolution and Reengineering (SANER)",
+  "year": 2025,
+  "date": "2025",
+  "abstract": "Malgré les avancées récentes des grands modèles de langage (LLM) pour la génération de code, leur non-déterminisme intrinsèque reste un obstacle majeur pour une recherche en génie logiciel fiable et reproductible. Cet article démontre l'intérêt de la stratégie de prompting Tree of Thoughts (ToT) comme alternative prometteuse pour améliorer la prévisibilité et la qualité des résultats de génération de code. Les expériences menées sur le modèle GPT-3.5 Turbo, à partir de 829 problèmes de génération de code issus des benchmarks CodeContests, APPS et HumanEval, montrent une réduction substantielle du non-déterminisme par rapport aux résultats antérieurs. Toutefois, la réduction de la variabilité sémantique reste moins marquée pour HumanEval (69%), révélant des défis propres à ce jeu de données que le ToT ne parvient pas entièrement à surmonter.",
+  "keywords": [
+    "Code Generation",
+    "Tree of Thoughts",
+    "LLMs",
+    "Non-Determinism"
+  ],
+  "pdf_url": "papers/First_paper_accepted_SANER2025 (1).pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "CONFIDENTIALITÉ ET EXPLICABILITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2024-synthese-presse-ia-memoire",
+  "title": "Proposition d'une approche de synthèse de la presse en ligne à base d'intelligence Artificielle",
+  "authors": [
+    { "name": "Issiaka Faissal Compaore", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F025" }
+  ],
+  "type": "Mémoire",
+  "venue": "Université Joseph Ki-Zerbo, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-02-08",
+  "abstract": "L'essor exponentiel des informations en ligne a engendré une difficulté croissante d'accès rapide aux actualités pertinentes. Ce mémoire explore la conception et la mise en œuvre d'un outil de synthèse de presse en ligne s'appuyant sur des modèles d'intelligence artificielle de pointe, intégrant deux modèles pré-entraînés, GPT-3.5 Turbo 16k et Pegasus Summarizer, pour générer des résumés automatiques de qualité à partir d'articles scrappés sur des sites d'actualités variés. La méthodologie comprend un processus de web scraping avec Beautiful Soup, l'intégration des modèles, le calcul de similarité des articles et la correspondance audio des résumés produits. Les résultats montrent que GPT-3.5 Turbo 16k surpasse les autres modèles en précision, avec un score BLEU de 16,39% et un score ROUGE de 0,66% sur un test de référence.",
+  "keywords": [
+    "Presse en ligne",
+    "Intelligence artificielle",
+    "Web scraping"
+  ],
+  "pdf_url": "papers/Memoire_Finale_Corrigez.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "LANGUE & PATRIMOINE",
+  "featured": false
+},
+{
+  "id": "citadel-2024-resume-plagiat-administration",
+  "title": "Apprentissage Profond pour le résumé de documents et la détection de plagiats dans les études de l'administration",
+  "authors": [
+    { "name": "Abdoul Fataoh Kaboré", "affiliation": "Université Virtuelle du Burkina Faso / CITADEL", "fellow_code": "F020" }
+  ],
+  "type": "Mémoire",
+  "venue": "Université Virtuelle du Burkina Faso, Ouagadougou",
+  "year": 2024,
+  "date": "2024",
+  "abstract": "Le traitement automatique du langage naturel (TALN) a connu un développement considérable grâce à l'apprentissage profond, permettant aux machines de comprendre, analyser et générer du langage naturel de manière plus précise. Ce mémoire propose une approche pour le résumé de documents et la détection de plagiat destinée aux décideurs de l'administration, en s'appuyant sur plusieurs modèles d'apprentissage profond afin d'identifier le plus adapté pour garantir des résultats de haute qualité. Une interface utilisateur a également été développée pour faciliter l'utilisation pratique de ces outils, avec des résultats satisfaisants ouvrant la voie à des perspectives pour des travaux futurs.",
+  "keywords": [
+    "Traitement du langage naturel",
+    "Résumé de document",
+    "Détection de plagiat",
+    "Apprentissage profond"
+  ],
+  "pdf_url": "papers/report.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "CONFIDENTIALITÉ ET EXPLICABILITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2024-empreinte-digitale-navigateur",
+  "title": "Proposition d'une approche pour l'amélioration des systèmes de traçage des utilisateurs du web à travers l'empreinte digitale du navigateur",
+  "authors": [
+    { "name": "Goya Alama Désiré Dao", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F012" }
+  ],
+  "type": "Mémoire",
+  "venue": "Université Joseph Ki-Zerbo, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-02-09",
+  "abstract": "L'empreinte digitale du navigateur est un système qui fait référence à la collecte d'informations uniques sur le navigateur web d'un utilisateur afin de créer un profil distinct, utilisable à des fins d'identification, de ciblage publicitaire ou de sécurité sur le web. Ce mémoire propose une approche pour améliorer les systèmes de traçage des utilisateurs du web à travers l'empreinte digitale du navigateur, en développant un système basé sur JavaScript permettant de générer des empreintes stables et diverses, résolvant ainsi les problèmes de stabilité et de diversité rencontrés par les systèmes existants. Une série de tests a permis d'évaluer le système développé, avec des résultats concluants quant à la stabilité, la diversité et l'inter-compatibilité des empreintes digitales fournies.",
+  "keywords": [
+    "Empreinte digitale du navigateur",
+    "Stabilité de l'empreinte digitale",
+    "Diversité de l'empreinte digitale",
+    "Inter-compatibilité"
+  ],
+  "pdf_url": "papers/Rapport_Final_Goya.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "CONFIDENTIALITÉ ET EXPLICABILITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2022-deepfake-vocal-personnalites",
+  "title": "DeepFake Vocal : Démonstration Audio avec les Voix de Personnalités Publiques",
+  "authors": [
+    { "name": "Albérick Euraste Djiré", "affiliation": "Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF) / CITADEL", "fellow_code": "F021" }
+  ],
+  "type": "Rapport",
+  "venue": "ISGE-BF, Ouagadougou, 2022",
+  "year": 2022,
+  "date": "2022",
+  "abstract": "Le DeepFake vocal est une technique reposant sur l'intelligence artificielle visant à usurper l'identité d'une personne en lui faisant dire des choses qu'elle n'a jamais dites, dans le but de manipuler l'opinion ou de nuire à la réputation de la cible. Ce rapport de stage étudie, teste et évalue deux modèles de synthèse vocale, DeepVoice 3 et FastSpeech 2, entraînés avec des extraits vocaux français, FastSpeech 2 présentant de meilleurs résultats. Pour contrer ce phénomène, une analyse et classification de divers paramètres acoustiques des signaux a été menée à l'aide de modèles de Deep Learning (réseaux de neurones convolutifs et récurrents), révélant que les Coefficients Cepstraux de Fréquence Mel sont plus efficaces pour la détection que les mel-spectrogrammes.",
+  "keywords": [
+    "DeepFake vocal",
+    "Synthèse vocale",
+    "FastSpeech",
+    "DeepVoice"
+  ],
+  "pdf_url": "papers/Rapport_Djire_Alberick_Euraste.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "FINTECH & SÉCURITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2022-analyse-images-satellitaires-campements",
+  "title": "Analyse Automatique d'Images Satellitaires : Détection d'Anomalies Pouvant Servir d'Indices de Campements de Groupes Armés",
+  "authors": [
+    { "name": "Micheline Bénédicte Moumoula", "affiliation": "Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF) / CITADEL", "fellow_code": "F005" }
+  ],
+  "type": "Rapport",
+  "venue": "ISGE-BF, Ouagadougou, 2022",
+  "year": 2022,
+  "date": "2022",
+  "abstract": "Ce rapport de stage présente le développement d'un système d'analyse automatique d'images satellitaires visant à détecter des anomalies pouvant servir d'indices de campements de groupes armés. Réalisé dans le cadre d'un stage de fin de cycle au sein de CITADEL, ce travail s'inscrit dans un contexte sécuritaire où l'intelligence artificielle appliquée à l'imagerie satellitaire peut contribuer à renforcer les outils d'aide à la décision en matière de sécurité et de surveillance du territoire.",
+  "keywords": [
+    "Sécurité",
+    "Intelligence artificielle",
+    "Analyse d'images"
+  ],
+  "pdf_url": "papers/rapport-Moumoula.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "CONFIDENTIALITÉ ET EXPLICABILITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2025-surveillance-multicamera-accidents",
+  "title": "Optimisation des systèmes de surveillance multi-caméras pour le suivi en temps réel d'objets d'intérêt : le cas des accidents de circulation de la ville de Ouagadougou et de Bobo-Dioulasso",
+  "authors": [
+    { "name": "Bakary Sanou", "affiliation": "Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF) / CITADEL", "fellow_code": "F009" }
+  ],
+  "type": "Rapport",
+  "venue": "ISGE-BF, Ouagadougou, 2025",
+  "year": 2025,
+  "date": "2025-03-18",
+  "abstract": "Les systèmes de vidéosurveillance ont progressivement évolué pour répondre aux besoins croissants en matière de prévention et d'intervention rapide face aux incidents. Ce rapport de stage, mené au service de vidéoprotection de la Direction Générale des Transmissions et de l'Informatique (DGTI) du Burkina Faso, porte sur l'optimisation d'un système de surveillance multi-caméras et sur la détection et le suivi en temps réel d'objets d'intérêt, appliqués au cas des accidents de circulation à Ouagadougou et Bobo-Dioulasso. Le travail comprend la constitution d'un jeu de données sur les accidents de circulation, le développement d'un modèle d'IA de détection d'accidents, ainsi que son intégration et son optimisation au sein d'un système de surveillance multi-caméras opérationnel.",
+  "keywords": [
+    "Vidéosurveillance",
+    "Détection d'objets",
+    "Vision par ordinateur",
+    "Accidents de circulation",
+    "Suivi en temps réel"
+  ],
+  "pdf_url": "papers/Rapport_SANOU_Bakary.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "FINTECH & SÉCURITÉ",
+  "featured": false
+},
+{
+  "id": "citadel-2024-application-vr-anatomie-vocale",
+  "title": "Conception d'une application éducative en réalité virtuelle pour l'enseignement de l'anatomie avec reconnaissance vocale",
+  "authors": [
+    { "name": "Nematou Kabore", "affiliation": "Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF) / CITADEL", "fellow_code": "F010" }
+  ],
+  "type": "Rapport",
+  "venue": "ISGE-BF, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-12-03",
+  "abstract": "L'enseignement de l'anatomie humaine repose traditionnellement sur des manuels, des modèles physiques et des dissections cadavériques, des méthodes qui présentent des limites en termes de coût, d'accessibilité et d'éthique. Ce rapport de stage explore comment la réalité virtuelle (RV) et l'intelligence artificielle peuvent réimaginer l'enseignement de l'anatomie. Le projet consiste à concevoir une application éducative en réalité virtuelle intégrant des modèles anatomiques 3D interactifs et un système de reconnaissance vocale basé sur l'IA, afin de rendre l'apprentissage de l'anatomie plus accessible, compréhensible et engageant pour les étudiants en médecine.",
+  "keywords": [
+    "Réalité virtuelle",
+    "Reconnaissance vocale",
+    "Anatomie",
+    "Éducation",
+    "Intelligence artificielle"
+  ],
+  "pdf_url": "papers/isge-rapport de stage-KABORE Nematou.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "SANTÉ & BIEN-ÊTRE",
+  "featured": false
+},
+{
+  "id": "citadel-2024-chatbot-institutionnel-federe",
+  "title": "Chatbot institutionnel basé sur l'apprentissage fédéré",
+  "authors": [
+    { "name": "Koguili Reine Eulalie Thiombiano", "affiliation": "École Polytechnique de Ouagadougou / CITADEL", "fellow_code": "F026" }
+  ],
+  "type": "Mémoire",
+  "venue": "École Polytechnique de Ouagadougou, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-10-16",
+  "abstract": "Le Burkina Faso, dans sa démarche de modernisation des services publics, met en place des sites web peu interactifs, obligeant les citoyens à naviguer difficilement pour trouver les informations juridiques et administratives nécessaires. Ce mémoire propose le développement d'un chatbot institutionnel basé sur l'apprentissage fédéré utilisant une approche Advanced RAG, combinant recherche et génération pour enrichir les réponses. Les données ont été transformées en embeddings via CamemBERT_Juridique, entraîné de façon fédérée, puis indexées dans Elasticsearch. Un module de classification oriente la question vers l'institution publique appropriée, tandis que le module de génération, basé sur Gemini Flash 1.5, reformule la réponse de manière claire et précise. Le système a été évalué avec des scores satisfaisants : similarité cosinus autour de 0,9 pour la récupération et 0,95 pour la génération, MSE stabilisé autour de 0,0275, ROUGE à 0,68 et BLEU à 0,62.",
+  "keywords": [
+    "Services publics",
+    "Chatbot",
+    "RAG",
+    "Apprentissage fédéré"
+  ],
+  "pdf_url": "papers/Rapport_Thiombiano_K_R_Eulalie_Final.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "LANGUE & PATRIMOINE",
+  "featured": false
+},
+{
+  "id": "citadel-2024-detection-cybermenaces-ml",
+  "title": "Détection et Classification des Cybermenaces en Utilisant les Méthodes de Machine Learning",
+  "authors": [
+    { "name": "Wendyam Carine Tapsoba", "affiliation": "Université Joseph Ki-Zerbo / CITADEL", "fellow_code": "F027" }
+  ],
+  "type": "Mémoire",
+  "venue": "Université Joseph Ki-Zerbo, Ouagadougou, 2024",
+  "year": 2024,
+  "date": "2024-02-08",
+  "abstract": "La sécurité des données, des systèmes informatiques et des internautes est confrontée à un défi majeur : la cybercriminalité. L'essor d'Internet au Burkina Faso a amplifié ces risques, devenant une préoccupation majeure pour la Brigade Centrale de Lutte Contre la Cybercriminalité (BCLCC). Ce mémoire propose une approche utilisant des algorithmes de Machine Learning tels que Support Vector Machine (SVM), Random Forest (RF) et Long Short Term Memory (LSTM) pour améliorer la détection et la classification des cybermenaces, à partir de trois jeux de données composés de texte et d'URLs, explorant le phishing, le cyberharcèlement et l'escroquerie en ligne. L'algorithme Random Forest s'est distingué comme le plus efficace, avec des taux de précision de 99,99% pour le cyberharcèlement, 99,4% pour le phishing et 99,94% pour l'escroquerie en ligne.",
+  "keywords": [
+    "Cybercriminalité",
+    "Machine Learning",
+    "Cybermenace",
+    "Détection"
+  ],
+  "pdf_url": "papers/tabsoba-yendyam.pdf",
+  "doi": "",
+  "status": "Publié",
+  "theme": "FINTECH & SÉCURITÉ",
+  "featured": false
+}
+
 ]

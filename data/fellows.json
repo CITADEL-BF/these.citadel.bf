@@ -1,6 +1,7 @@
 [
   {
     "id": "bissyande",
+    "code": "F001",
     "name": "Dr BISSYANDE",
     "title": "Chercheur Senior",
     "role": "senior",
@@ -15,6 +16,7 @@
   },
   {
     "id": "sabane",
+    "code": "F002",
     "name": "Dr SABANE",
     "title": "Chercheur Senior",
     "role": "senior",
@@ -29,6 +31,7 @@
   },
   {
     "id": "tinto",
+    "code": "F003",
     "name": "Mr TINTO",
     "title": "Chercheur Senior",
     "role": "senior",
@@ -43,6 +46,7 @@
   },
   {
     "id": "kafando",
+    "code": "F004",
     "name": "Rodrique Kafando",
     "title": "Directeur de Recherche",
     "role": "directeur",
@@ -56,6 +60,7 @@
   },
   {
     "id": "MOUMOULA",
+    "code": "F005",
     "name": "Micheline Bénédicte MOUMOULA",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -72,6 +77,7 @@
   },
   {
     "id": "Theophile",
+    "code": "F006",
     "name": "Theophile KIENDREBEOGO",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -88,6 +94,7 @@
   },
   {
     "id": "BONKOUNGOU",
+    "code": "F007",
     "name": "Abdoul Aziz BONKOUNGOU",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -103,6 +110,7 @@
   },
   {
     "id": "YAMEOGO",
+    "code": "F008",
     "name": "Sidbewendin Angelique YAMEOGO",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -118,6 +126,7 @@
   },
   {
     "id": "Bakary-SANOU",
+    "code": "F009",
     "name": "Bakary SANOU",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -133,6 +142,7 @@
   },
   {
     "id": "Nematou-KABORE",
+    "code": "F010",
     "name": "Nematou KABORE",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -148,6 +158,7 @@
   },
   {
     "id": "M. W. Zachée",
+    "code": "F011",
     "name": "BENIN MASSABIE WENDYAM ZACHEE",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -163,6 +174,7 @@
   },
   {
     "id": "Goya",
+    "code": "F012",
     "name": "Goya Alama Désiré DAO",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -176,8 +188,9 @@
     "contribution": "J'ai contribué à l'amélioration des systèmes de traçage des utilisateurs du web à travers l'empreinte digitale du navigateur ",
     "fonction_actuelle": " Ingénieur de conception en Ingénierie Logicielle et Systèmes d'Informations Informatisés "
   },
-   {
+  {
     "id": "OUATTARA",
+    "code": "F013",
     "name": "Maimouna OUATTARA",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -194,6 +207,7 @@
   },
   {
     "id": "Cheik",
+    "code": "F014",
     "name": "Cheik Aboubakar Sidiki SANA",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -209,6 +223,7 @@
   },
   {
     "id": "Charifa",
+    "code": "F015",
     "name": "Ina Aminatou Charifa  PARE",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -224,6 +239,7 @@
   },
   {
     "id": "Hamed",
+    "code": "F016",
     "name": "Hamed Joseph OUILY",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -237,6 +253,7 @@
   },
   {
     "id": "Kader",
+    "code": "F017",
     "name": "Abdoul Kader KABORE",
     "title": "Directeur de Recherche",
     "role": "directeur",
@@ -250,6 +267,7 @@
   },
   {
     "id": "nikiema",
+    "code": "F018",
     "name": "Serge Lionel Nikiema",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -264,6 +282,7 @@
   },
   {
     "id": "Athanase",
+    "code": "F019",
     "name": "Athanase SAWADOGO",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -278,6 +297,7 @@
   },
   {
     "id": "Fataoh",
+    "code": "F020",
     "name": "Abdoul Fataoh Kaboré",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -292,6 +312,7 @@
   },
   {
     "id": "Alberick",
+    "code": "F021",
     "name": "Albérick Euraste Djiré",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -306,6 +327,7 @@
   },
   {
     "id": "Kabore",
+    "code": "F022",
     "name": "Moumini Kaboré",
     "title": "Fellow CITADEL",
     "role": "fellow",
@@ -316,7 +338,89 @@
       "CONFIDENTIALITÉ ET EXPLICABILITÉ",
       "FINTECH & SÉCURITÉ"
     ],
-    "contribution":
-    "publications_count"
-  }
+    "publications_count": 0,
+    "contribution": ""
+  },
+  {
+  "id": "Nakoulma",
+  "code": "F023",
+  "name": "Sidnoma Lorenza Marie-Lise NAKOULMA",
+  "title": "Fellow CITADEL",
+  "role": "fellow",
+  "photo": "../assets/images/chercheurs/Lorenza-NAKOULMA.webp",
+  "bio": "Diplômée en Génie des Systèmes Électriques de l'Institut Supérieur de Génie Électrique du Burkina Faso (ISGE-BF), j'ai rejoint CITADEL pour un stage de fin d'études autour d'un enjeu clé de la transition énergétique : l'optimisation des systèmes solaires photovoltaïques. Face aux limites des méthodes conventionnelles de suivi du point de puissance maximale (MPPT) telles que P&O et INC, notamment leurs oscillations et leur manque de réactivité face aux variations environnementales, j'ai développé un algorithme MPPT basé sur les réseaux de neurones artificiels, capable de s'adapter en temps réel aux conditions changeantes d'ensoleillement et de température.",
+  "email": "nakoulmalorenza@gmail.com",
+  "themes": [
+    "ÉNERGIE ET CHANGEMENT CLIMATIQUE"
+  ],
+  "publications_count": 0,
+  "contribution": "J'ai contribué à l'amélioration des performances d'un système solaire photovoltaïque grâce à un algorithme MPPT basé sur l'intelligence artificielle.",
+  "fonction_actuelle": "Je suis Ingénieure de conception en systèmes électriques et énergies renouvelables / développeuse de logiciels"
+},
+{
+  "id": "Sadogo-Salimata",
+  "code": "F024",
+  "name": "Salimata SAWADOGO",
+  "title": "Fellow CITADEL",
+  "role": "fellow",
+  "photo": "../assets/images/chercheurs/salimata.jpg",
+  "bio": "Diplômée en Sécurité Informatique et Cybersécurité de l'Université Joseph KI-ZERBO, j'ai rejoint CITADEL avec la conviction que la fiabilité des grands modèles de langage (LLM) est un enjeu central pour l'avenir de l'ingénierie logicielle. Je me suis attaquée à un problème technique majeur : le non-déterminisme des LLM dans la génération de code, qui menace la reproductibilité des résultats produits. J'ai étudié et évalué l'approche de l'Arbre des Pensées (Tree of Thoughts) sur le modèle GPT-3.5 Turbo, à travers une analyse rigoureuse de plusieurs centaines de problèmes de génération de code sur divers benchmarks, démontrant qu'elle permet de réduire significativement cette variabilité et d'améliorer la cohérence des résultats produits.",
+  "email": "sdgsalma@gmail.com",
+  "themes": [
+    "CONFIDENTIALITÉ ET EXPLICABILITÉ"
+  ],
+  "publications_count": 0,
+  "contribution": "J'ai contribué à l'évaluation de l'approche de l'Arbre des Pensées (ToT) pour réduire le non-déterminisme des grands modèles de langage dans la génération de code.",
+  "fonction_actuelle": "Ingénieur de conception chez LuxDev || Doctorat en cours"
+},
+{
+  "id": "Compaore-Issiaka",
+  "code": "F025",
+  "name": "Issiaka Faissal COMPAORE",
+  "title": "Fellow CITADEL",
+  "role": "fellow",
+  "photo": "../assets/images/chercheurs/COMPAORE_Issiaka_Faissal.jpeg",
+  "bio": "Diplômé en Ingénierie Logicielle et Système d'Information Informatisé de l'Université Joseph KI-ZERBO, j'ai rejoint CITADEL avec l'ambition de répondre à un défi croissant de l'ère numérique : la surabondance d'informations en ligne rendant l'accès rapide aux actualités pertinentes de plus en plus difficile. J'ai conçu et développé un outil de synthèse de presse en ligne basé sur l'intelligence artificielle, intégrant les modèles GPT-3.5 Turbo 16k et Pegasus Summarizer pour générer des résumés automatiques de qualité à partir d'articles scrappés sur des sites d'actualités variés.",
+  "email": "issiakafaissal2j@gmail.com",
+  "themes": [
+    "LANGUE & PATRIMOINE"
+  ],
+  "publications_count": 0,
+  "contribution": "J'ai contribué à la conception et au développement d'un outil de synthèse de presse en ligne à base d'intelligence artificielle, combinant web scraping et modèles pré-entraînés de résumé automatique.",
+  "fonction_actuelle": "Ingenieur de conception Genie Logiciel"
+},
+{
+  "id": "Thiombiano-Koguili",
+  "code": "F026",
+  "name": "Koguili Reine Eulalie THIOMBIANO",
+  "title": "Fellow CITADEL",
+  "role": "fellow",
+  "photo": "../assets/images/chercheurs/thionn.png",
+  "bio": "Étudiante en fin de cycle master à l'École Polytechnique de Ouagadougou, j'ai rejoint CITADEL avec la conviction que l'intelligence artificielle peut renforcer l'accès au droit et la compréhension des institutions. Je me suis attaquée à un enjeu essentiel pour la gouvernance : rendre les textes de loi burkinabè plus accessibles et exploitables. À travers la conception de LegiChat, un chatbot institutionnel dédié au traitement des textes juridiques burkinabè, j'ai exploré l'usage de l'apprentissage fédéré pour développer des systèmes d'IA capables d'analyser et d'interpréter l'information juridique tout en respectant les contraintes liées aux données sensibles. Aujourd'hui, je poursuis cette rigueur scientifique en tant que doctorante à Radboud University aux Pays-Bas, convaincue qu'une IA responsable est une IA qui renforce la transparence et l'accès au savoir.",
+  "email": "",
+  "themes": [
+    "LANGUE & PATRIMOINE",
+    "CONFIDENTIALITÉ ET EXPLICABILITÉ"
+  ],
+  "publications_count": 0,
+  "contribution": "J'ai contribué à la conception et à la mise en œuvre de LegiChat, un chatbot institutionnel basé sur l'apprentissage fédéré, dédié au traitement des textes juridiques burkinabè.",
+  "fonction_actuelle": "Doctorante à Radboud University, Pays-Bas"
+},
+{
+  "id": "Tapsoba-Carine",
+  "code": "F027",
+  "name": "Wendyam Carine TAPSOBA",
+  "title": "Fellow CITADEL",
+  "role": "fellow",
+  "photo": "../assets/images/chercheurs/tabsoba-yendyam.jpeg",
+  "bio": "Diplômée en Sécurité Informatique et Cybersécurité de l'Université Joseph KI-ZERBO, j'ai rejoint CITADEL avec la conviction que le Machine Learning peut renforcer la lutte contre la cybercriminalité au Burkina Faso. Dans le cadre d'un projet mené en collaboration avec la Brigade Centrale de Lutte Contre la Cybercriminalité (BCLCC), j'ai proposé une approche utilisant des algorithmes de Machine Learning (SVM, Random Forest et LSTM) pour améliorer la détection et la classification des cybermenaces, en explorant trois menaces courantes : le phishing, le cyberharcèlement et l'escroquerie en ligne. L'algorithme Random Forest s'est distingué comme le plus efficace, atteignant des taux de précision proches de 100% sur les trois menaces étudiées.",
+  "email": "",
+  "themes": [
+    "FINTECH & SÉCURITÉ",
+    "CONFIDENTIALITÉ ET EXPLICABILITÉ"
+  ],
+  "publications_count": 0,
+  "contribution": "J'ai contribué à l'amélioration de la détection et de la classification des cybermenaces (phishing, cyberharcèlement, escroquerie en ligne) grâce à des algorithmes de Machine Learning, en collaboration avec la BCLCC.",
+  "fonction_actuelle": ""
+}
 ]

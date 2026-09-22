@@ -6,10 +6,7 @@ function countPubs(fellow) {
   return pubsData.filter(p => {
     if (p.submitted_by && p.submitted_by.toLowerCase() === fellow.email.toLowerCase()) return true;
     if (Array.isArray(p.authors)) {
-      return p.authors.some(a =>
-        a.name.toLowerCase().includes(fellow.name.split(' ').pop().toLowerCase()) ||
-        fellow.name.toLowerCase().includes(a.name.split(' ').pop().toLowerCase())
-      );
+      return p.authors.some(a => a.fellow_code && a.fellow_code === fellow.code);
     }
     return false;
   }).length;
@@ -108,13 +105,10 @@ function showProfile(id) {
   document.getElementById('fellowsGrid').style.display = 'none';
   document.getElementById('fellowProfile').style.display = 'block';
 
-  const fellowPubs = pubsData.filter(p => {
+    const fellowPubs = pubsData.filter(p => {
     if (p.submitted_by && p.submitted_by.toLowerCase() === fellow.email.toLowerCase()) return true;
     if (Array.isArray(p.authors)) {
-      return p.authors.some(a =>
-        a.name.toLowerCase().includes(fellow.name.split(' ').pop().toLowerCase()) ||
-        fellow.name.toLowerCase().includes(a.name.split(' ').pop().toLowerCase())
-      );
+      return p.authors.some(a => a.fellow_code && a.fellow_code === fellow.code);
     }
     return false;
   });

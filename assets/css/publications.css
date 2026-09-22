@@ -1,6 +1,6 @@
 /* ── Page Publications ── */
 .pub-page {
-  max-width: 900px;
+  max-width: 1400px !important;
   margin: 0 auto;
   padding: 36px 20px;
 }
