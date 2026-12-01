@@ -25,6 +25,16 @@ const typeColors = {
   'Mémoire':    { bg: '#CCFBF1', color: '#0F766E' },
 };
 
+// Retourne la liste des noms d'auteurs, que authors soit un tableau d'objets ou une chaîne
+function getAuthorNames(p) {
+  if (Array.isArray(p.authors)) {
+    return p.authors.map(a => (typeof a === 'string' ? a : a.name)).filter(Boolean);
+  }
+  if (typeof p.authors === 'string' && p.authors.trim()) {
+    return p.authors.split(',').map(s => s.trim()).filter(Boolean);
+  }
+  return [];
+}
 Promise.all([
   fetch('../data/publications.json').then(r => r.json()).catch(() => []),
   fetch(`${SUPABASE_URL}/rest/v1/publications?select=*&status=eq.Publié&order=created_at.desc`, {
@@ -86,10 +96,16 @@ function saveState() {
 
 function populateFilters() {
   const years = [...new Set(allPubs.map(p => p.year))].sort((a,b) => b-a);
-  const authors = [...new Set(allPubs.map(p => p.authors || ''))];
+  const authors = [...new Set(allPubs.flatMap(getAuthorNames))]
+  .sort((a, b) => a.localeCompare(b, 'fr'));
   const themes = [...new Set(allPubs.map(p => p.theme))];
   years.forEach(y => filterYear.innerHTML += `<option value="${y}">${y}</option>`);
-  authors.forEach(a => filterAuthor.innerHTML += `<option value="${a}">${a}</option>`);
+  authors.forEach(a => {
+  const opt = document.createElement('option');
+  opt.value = a;
+  opt.textContent = a;
+  filterAuthor.appendChild(opt);
+});
   ['Article','Thèse','Rapport','Poster','Mémoire'].forEach(t => filterType.innerHTML += `<option value="${t}">${t}</option>`);
   themes.forEach(t => filterTheme.innerHTML += `<option value="${t}">${t}</option>`);
 
@@ -109,8 +125,7 @@ function applyFilters(keepPage = false) {
   let res = allPubs;
   if (currentType) res = res.filter(p => p.type === currentType);
   if (filterYear.value) res = res.filter(p => p.year == filterYear.value);
-  if (filterAuthor.value) res = res.filter(p => p.authors && p.authors.includes(filterAuthor.value));
-  if (filterType.value) res = res.filter(p => p.type === filterType.value);
+  if (filterAuthor.value) res = res.filter(p => getAuthorNames(p).includes(filterAuthor.value));  if (filterType.value) res = res.filter(p => p.type === filterType.value);
   if (filterTheme.value) res = res.filter(p => p.theme === filterTheme.value);
   if (q) {
     const fuse = new Fuse(res, { keys: ['title','abstract','keywords','authors.name'], threshold: 0.4 });
